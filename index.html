@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Isabella Rios | Lash Designer e Esteticista em Pouso Alegre</title>
+<meta name="description" content="Isabella Rios, lash designer e esteticista em Pouso Alegre/MG. Especialista em volume brasileiro, com +3.000 procedimentos. Extensão de cílios, limpeza de pele, sobrancelhas e cursos. Agende seu horário.">
+<meta property="og:title" content="Isabella Rios | Lash Designer e Esteticista">
+<meta property="og:description" content="Cuidar de você é meu propósito. Especialista em volume brasileiro em Pouso Alegre.">
+<meta property="og:image" content="isabella.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine:#7c2b40;         /* vinho/bordô */
+  --wine-deep:#5f1f30;
+  --rose:#d98ba0;         /* rosa */
+  --rose-soft:#f0cdd6;
+  --gold:#c2a15a;
+  --gold-deep:#a8863f;
+  --ink:#2e1f24;          /* vinho-carvão */
+  --muted:#8a7079;
+  --muted-2:#b19aa2;
+  --bg:#faf2f2;           /* branco rosado */
+  --bg-2:#ffffff;
+  --blush-2:#f4e4e6;
+  --line:#f0dde0;
+  --line-2:#e6c9cf;
+  --wa:#25d366;
+  --radius:4px;
+  --maxw:1160px;
+  --shadow:0 34px 70px -32px rgba(95,31,48,.42);
+  --shadow-soft:0 20px 44px -26px rgba(95,31,48,.28);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;font-weight:400;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Prata',serif;font-weight:400;line-height:1.18;letter-spacing:.005em}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 24px}
+.eyebrow{font-family:'Jost';text-transform:uppercase;letter-spacing:.3em;font-size:11.5px;font-weight:500;color:var(--wine)}
+.section{padding:104px 0}
+@media(max-width:760px){.section{padding:66px 0}}
+.rule{display:flex;align-items:center;justify-content:center;gap:14px;color:var(--gold)}
+.rule::before,.rule::after{content:"";height:1px;width:54px;background:linear-gradient(90deg,transparent,var(--gold))}
+.rule::after{background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* Wordmark */
+.wm{display:flex;flex-direction:column;line-height:1.1}
+.wm .n{font-family:'Prata',serif;font-size:22px;color:var(--ink);letter-spacing:.01em}
+.wm .s{font-family:'Jost';text-transform:uppercase;letter-spacing:.24em;font-size:8px;color:var(--wine);font-weight:500;margin-top:3px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:'Jost';font-weight:500;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase;
+  padding:15px 30px;border-radius:999px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-wa{background:var(--wa);color:#04240f;box-shadow:0 12px 26px -12px rgba(37,211,102,.55)}
+.btn-wa:hover{transform:translateY(-2px);box-shadow:0 18px 34px -12px rgba(37,211,102,.65)}
+.btn-wine{background:linear-gradient(120deg,var(--wine),var(--wine-deep));color:#fff;box-shadow:0 14px 30px -14px rgba(95,31,48,.55)}
+.btn-wine:hover{transform:translateY(-2px);box-shadow:0 20px 40px -16px rgba(95,31,48,.65)}
+.btn-ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn-ghost:hover{border-color:var(--wine);color:var(--wine);transform:translateY(-2px)}
+.btn-block{width:100%;justify-content:center}
+.btn:active{transform:translateY(0) scale(.99)}
+
+/* Nav */
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,242,242,.86);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav-in{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav-links{display:flex;align-items:center;gap:34px}
+.nav-links a{font-family:'Jost';font-size:14px;letter-spacing:.05em;color:var(--muted);font-weight:500;text-transform:uppercase;transition:color .15s}
+.nav-links a:hover{color:var(--wine)}
+.nav-cta .btn{padding:11px 22px;font-size:12px}
+.burger{display:none;background:#fff;border:1px solid var(--line-2);border-radius:10px;padding:9px;cursor:pointer}
+.burger svg{width:22px;height:22px;stroke:var(--ink)}
+@media(max-width:940px){.nav-links,.nav-cta .btn-ghost{display:none}.burger{display:inline-flex}}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:70px 0 86px}
+.hero::before{content:"";position:absolute;top:-150px;right:-120px;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(217,139,160,.2),transparent 62%);z-index:0}
+.hero::after{content:"";position:absolute;bottom:-170px;left:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(194,161,90,.14),transparent 62%);z-index:0}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:58px;align-items:center}
+.hero h1{font-size:clamp(38px,5.3vw,64px);margin:20px 0 0}
+.hero h1 em{font-style:italic;color:var(--wine)}
+.hero .sub{margin-top:22px;font-size:clamp(16px,2vw,18px);color:var(--muted);max-width:42ch}
+.hero-actions{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line-2);border-radius:999px;background:#fff;font-size:12.5px;color:var(--muted);font-weight:400;box-shadow:var(--shadow-soft)}
+.hero-badge .stars{color:var(--gold);letter-spacing:1px}
+.hero-badge b{color:var(--ink)}
+.hero-visual{position:relative}
+.ph{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--rose-soft),var(--rose));box-shadow:var(--shadow)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-visual .ph{aspect-ratio:4/4.7;max-width:420px;margin-left:auto;border-radius:6px}
+.hero-visual .float{position:absolute;left:-16px;bottom:30px;background:#fff;padding:15px 20px;box-shadow:var(--shadow);text-align:center;border-radius:6px}
+.hero-visual .float .n{font-family:'Prata';font-size:24px;color:var(--wine);line-height:1}
+.hero-visual .float small{font-family:'Jost';font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:940px){.hero-grid{grid-template-columns:1fr;gap:44px}.hero-visual .ph{margin:0 auto}}
+
+/* Trust */
+.trust{background:linear-gradient(135deg,var(--wine),var(--wine-deep));color:#f3dfe4}
+.trust-in{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:30px 0}
+.trust-item{text-align:center}
+.trust-item .n{font-family:'Prata';font-size:28px;color:#fff}
+.trust-item .n .s{color:var(--gold)}
+.trust-item .l{font-family:'Jost';font-size:11px;color:var(--rose-soft);text-transform:uppercase;letter-spacing:.15em;margin-top:2px}
+@media(max-width:600px){.trust-in{grid-template-columns:1fr;gap:16px}}
+
+/* Head */
+.head{max-width:640px;margin:0 auto 56px;text-align:center}
+.head h2{font-size:clamp(30px,4.6vw,50px);margin-top:16px}
+.head p{margin-top:14px;color:var(--muted);font-size:16.5px}
+
+/* Sobre */
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:58px;align-items:center}
+.about .ph{aspect-ratio:4/4.5;border-radius:6px}
+.about-text h2{font-size:clamp(30px,4.4vw,46px);margin-top:14px}
+.about-text .lead{font-family:'Prata';font-style:italic;font-size:23px;color:var(--wine);margin-top:18px;line-height:1.4}
+.about-text p{color:var(--muted);font-size:16.5px;margin-top:16px}
+.about-text p strong{color:var(--ink);font-weight:600}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.badges span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line-2);border-radius:999px;padding:9px 16px;font-size:13px;color:var(--ink);font-weight:500}
+.badges span i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+@media(max-width:940px){.about{grid-template-columns:1fr;gap:38px}.about .ph{max-width:400px;margin:0 auto}}
+
+/* Serviços */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:6px;padding:34px 30px;display:flex;gap:22px;transition:transform .2s,box-shadow .2s,border-color .2s}
+.svc:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--rose-soft)}
+.svc .ic{width:56px;height:56px;flex:none;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--blush-2),var(--rose-soft));border:1px solid var(--line-2)}
+.svc .ic svg{width:26px;height:26px;stroke:var(--wine)}
+.svc h3{font-size:23px}
+.svc p{margin-top:8px;color:var(--muted);font-size:14.5px}
+.svc a{margin-top:16px;display:inline-flex;align-items:center;gap:8px;color:var(--wine);font-family:'Jost';letter-spacing:.06em;text-transform:uppercase;font-size:12px;font-weight:500}
+.svc a svg{width:15px;height:15px;stroke:var(--wine);transition:transform .18s}
+.svc:hover a svg{transform:translateX(4px)}
+@media(max-width:760px){.svc-grid{grid-template-columns:1fr}.svc{flex-direction:column;gap:16px}}
+
+/* Cursos destaque */
+.course{background:linear-gradient(135deg,var(--wine),var(--wine-deep));color:#f4e2e6;position:relative;overflow:hidden}
+.course::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(194,161,90,.24),transparent 55%)}
+.course-in{position:relative;z-index:1;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.course .tag{font-family:'Jost';text-transform:uppercase;letter-spacing:.26em;font-size:11px;color:var(--gold)}
+.course h2{font-size:clamp(28px,4vw,44px);color:#fff;margin-top:12px}
+.course p{color:#e4c8ce;margin-top:14px;font-size:16px}
+.course .cbox{text-align:center}
+.course .cbox .num{font-family:'Prata';font-size:58px;color:#fff;line-height:1}
+.course .cbox .lbl{font-family:'Jost';text-transform:uppercase;letter-spacing:.14em;font-size:12px;color:var(--gold)}
+.course .cbox .btn{margin-top:20px;background:#fff;color:var(--wine)}
+@media(max-width:820px){.course-in{grid-template-columns:1fr;gap:28px;text-align:center}}
+
+/* Depoimentos */
+.dep-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dep{background:#fff;border:1px solid var(--line);border-radius:6px;padding:30px 28px;display:flex;flex-direction:column}
+.dep .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.dep p{margin-top:14px;color:var(--ink);font-size:15px;font-style:italic;flex:1}
+.dep .who{margin-top:18px;display:flex;align-items:center;gap:12px}
+.dep .av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--wine),var(--wine-deep));color:var(--gold);font-family:'Prata';font-size:16px}
+.dep .who small{color:var(--muted-2);font-size:12px}
+@media(max-width:900px){.dep-grid{grid-template-columns:1fr}}
+
+/* Contato */
+.contact-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+.info{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info .ic{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--blush-2);border:1px solid var(--line-2)}
+.info .ic svg{width:21px;height:21px;stroke:var(--wine)}
+.info .t{font-family:'Jost';text-transform:uppercase;letter-spacing:.14em;font-size:11px;color:var(--muted-2)}
+.info .v{font-size:15.5px;color:var(--ink);margin-top:3px}
+.info .v a:hover{color:var(--wine)}
+.contact-cta{background:linear-gradient(160deg,var(--wine),var(--wine-deep));border-radius:6px;padding:40px 34px;color:#f4e2e6;box-shadow:var(--shadow)}
+.contact-cta h3{font-size:28px;color:#fff}
+.contact-cta p{color:#e4c8ce;font-size:15px;margin:12px 0 22px}
+.contact-cta .btn-wa{background:#fff;color:var(--wine)}
+.contact-cta .btn-light{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(240,205,214,.5);margin-top:12px}
+.contact-cta .btn-light:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.socials{display:flex;gap:12px;margin-top:22px}
+.socials a{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(240,205,214,.4);display:grid;place-items:center;transition:transform .18s,background .18s}
+.socials a:hover{transform:translateY(-3px);background:rgba(255,255,255,.2)}
+.socials a svg{width:21px;height:21px;fill:#fff}
+@media(max-width:940px){.contact-grid{grid-template-columns:1fr;gap:32px}}
+
+/* Footer */
+footer{background:var(--wine-deep);color:#e4c8ce;padding:50px 0 60px;text-align:center}
+footer .wm{align-items:center}
+footer .wm .n{color:#fff}
+footer .wm .s{color:var(--gold)}
+footer .made{color:#c79aa5;font-size:12.5px;margin-top:16px;line-height:1.8}
+
+/* Float WA */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 14px 30px -6px rgba(37,211,102,.55);animation:pulse 2.6s infinite}
+.wa-float svg{width:32px;height:32px;fill:#04240f}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.16,1,.3,1),transform .8s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.wa-float{animation:none}html{scroll-behavior:auto}}
+
+/* Mobile menu */
+.mobile-menu{display:none;position:fixed;inset:80px 0 0;z-index:49;background:rgba(250,242,242,.98);backdrop-filter:blur(8px);padding:28px 24px;flex-direction:column;gap:4px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{padding:16px 4px;font-family:'Prata';font-size:22px;border-bottom:1px solid var(--line);color:var(--ink)}
+.mobile-menu .btn{margin-top:22px}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#topo" class="wm">
+      <span class="n">Isabella Rios</span>
+      <span class="s">Lash Designer &amp; Esteticista</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#servicos" class="btn btn-ghost">Serviços</a>
+      <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.9.92-2.84-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-5.8c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+        Agendar
+      </a>
+    </div>
+    <button class="burger" id="burger" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#cursos">Cursos</a><a href="#contato">Contato</a>
+  <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa btn-block">Agendar meu horário</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <span class="hero-badge"><span class="stars">★★★★★</span> <b>5,0</b> · 41 avaliações no Google</span>
+      <p class="eyebrow" style="margin-top:20px">Lash Designer &amp; Esteticista · Pouso Alegre</p>
+      <h1>Um olhar marcante e uma pele <em>cuidada</em></h1>
+      <p class="sub">Extensão de cílios, cuidados faciais e muito carinho em cada detalhe. Cuidar de você é o meu propósito.</p>
+      <div class="hero-actions">
+        <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar meu horário
+        </a>
+        <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ph"><img src="isabella.jpg" alt="Isabella Rios, lash designer e esteticista" style="object-position:50% 20%" onerror="this.remove()"></div>
+      <div class="float">
+        <span class="n">Isabella Rios</span><br>
+        <small>Lash Designer &amp; Esteticista</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <div class="trust-item reveal"><div class="n">5,0 <span class="s">★</span></div><div class="l">41 avaliações no Google</div></div>
+    <div class="trust-item reveal"><div class="n">+3.000</div><div class="l">procedimentos realizados</div></div>
+    <div class="trust-item reveal"><div class="n">Volume Brasileiro</div><div class="l">especialista em cílios</div></div>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section class="section" id="sobre">
+  <div class="wrap about">
+    <div class="reveal">
+      <div class="ph"><img src="isabella.jpg" alt="Isabella Rios" style="object-position:50% 18%" onerror="this.remove()"></div>
+    </div>
+    <div class="about-text reveal">
+      <p class="eyebrow">Sobre a Isabella</p>
+      <h2>Cuidar de você é o meu propósito</h2>
+      <p class="lead">"O capricho e o cuidado com cada detalhe fazem toda a diferença."</p>
+      <p>Sou a <strong>Isabella Rios</strong>, lash designer e esteticista em Pouso Alegre. Sou <strong>especialista em volume brasileiro</strong> e já realizei <strong>mais de 3.000 procedimentos</strong>, sempre buscando um resultado leve, natural e que valorize a sua beleza.</p>
+      <p>Além de atender, também <strong>ministro cursos presenciais</strong> para quem deseja se tornar lash designer. Cada cliente é único, e o meu compromisso é cuidar de você com técnica e carinho.</p>
+      <div class="badges">
+        <span><i></i> Especialista em volume brasileiro</span>
+        <span><i></i> +3.000 procedimentos</span>
+        <span><i></i> Cursos presenciais</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section" id="servicos" style="background:var(--blush-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="rule">&#10047;</div>
+      <p class="eyebrow" style="margin-top:14px">Serviços</p>
+      <h2>Beleza e cuidado para você</h2>
+      <p>Do olhar à pele, com técnica e delicadeza. Escolha o seu cuidado e agende pelo WhatsApp.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-6 10-6 10 6 10 6"/><path d="M4 10l-1-2M8 8l-.5-2.2M12 7.5V5M16 8l.5-2.2M20 10l1-2"/></svg></div>
+        <div><h3>Extensão de Cílios</h3>
+          <p>Volume brasileiro e outras técnicas para um olhar marcante, leve e natural.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Quero%20agendar%20extens%C3%A3o%20de%20c%C3%ADlios." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3 4-5 6-5 9a5 5 0 0 0 10 0c0-3-2-5-5-9z"/><path d="M9.5 13.5c.5 1.2 1.5 2 2.5 2"/></svg></div>
+        <div><h3>Limpeza de Pele</h3>
+          <p>Pele renovada, limpa e viçosa, com todo o cuidado que ela merece.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Quero%20agendar%20uma%20limpeza%20de%20pele." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9c3-2 6-3 9-3s6 1 9 3"/><path d="M6 9c1 2 3 3 6 3s5-1 6-3"/></svg></div>
+        <div><h3>Design de Sobrancelhas</h3>
+          <p>Sobrancelhas alinhadas ao seu rosto, para emoldurar o olhar com harmonia.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Quero%20agendar%20design%20de%20sobrancelhas." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+      <article class="svc reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 13c1 1.5 2.5 2 4 2s3-.5 4-2"/><circle cx="9" cy="10" r=".6"/><circle cx="15" cy="10" r=".6"/></svg></div>
+        <div><h3>Cuidados Faciais</h3>
+          <p>Tratamentos para a saúde e o viço da pele, atenciosos a cada necessidade.</p>
+          <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Quero%20saber%20sobre%20os%20cuidados%20faciais." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CURSOS -->
+<section class="section course" id="cursos">
+  <div class="wrap course-in">
+    <div class="reveal">
+      <p class="tag">Cursos presenciais</p>
+      <h2>Torne-se uma Lash Designer</h2>
+      <p>Compartilho a minha técnica e experiência em cursos presenciais, para você aprender de verdade e começar a atuar com segurança. Vagas limitadas por turma.</p>
+    </div>
+    <div class="cbox reveal">
+      <div class="num">+3.000</div>
+      <div class="lbl">procedimentos de experiência</div>
+      <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Tenho%20interesse%20nos%20seus%20cursos%20presenciais." target="_blank" rel="noopener" class="btn">Quero fazer o curso</a>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="section" id="depoimentos">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="rule">&#10047;</div>
+      <p class="eyebrow" style="margin-top:14px">Depoimentos</p>
+      <h2>Quem confia, recomenda</h2>
+      <p>5,0 de média em 41 avaliações no Google.</p>
+    </div>
+    <div class="dep-grid">
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Simplesmente impecável! O capricho e o cuidado com cada fio fazem toda a diferença. Meus cílios ficaram lindos, leves e naturais. Recomendo de olhos fechados!"</p>
+        <div class="who"><span class="av">C</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"O trabalho da Isa é impecável. Tenho rosácea e ela é sempre muito atenciosa aos cuidados que a minha pele exige. Fico extremamente satisfeita."</p>
+        <div class="who"><span class="av">C</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+      <div class="dep reveal">
+        <div class="stars">★★★★★</div>
+        <p>"A Isa é uma excelente profissional! Já sou cliente dela há mais de um ano. O seu trabalho é impecável e carinhoso. Com certeza indico!"</p>
+        <div class="who"><span class="av">C</span><span><small>Avaliação no Google</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section" id="contato" style="background:var(--blush-2);border-top:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head reveal">
+      <div class="rule">&#10047;</div>
+      <p class="eyebrow" style="margin-top:14px">Contato e localização</p>
+      <h2>Vamos cuidar de você?</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div><div class="t">Endereço</div><div class="v">Av. Moisés Lopes da Silva, 585<br>Pouso Alegre / MG</div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+          <div><div class="t">WhatsApp</div><div class="v"><a href="https://api.whatsapp.com/send?phone=5535997627145" target="_blank" rel="noopener">(35) 99762-7145</a></div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></div>
+          <div><div class="t">Instagram</div><div class="v"><a href="https://www.instagram.com/isarios_estetica/" target="_blank" rel="noopener">@isarios_estetica</a></div></div>
+        </div>
+        <div class="info">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 4v3"/></svg></div>
+          <div><div class="t">Agendamento</div><div class="v">Atendimento com hora marcada, pelo WhatsApp</div></div>
+        </div>
+      </div>
+      <div class="contact-cta reveal">
+        <h3>Agende o seu horário</h3>
+        <p>Me chame no WhatsApp, conte o que você deseja e vamos cuidar da sua beleza com todo o carinho.</p>
+        <a href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-wa btn-block">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+          Agendar pelo WhatsApp
+        </a>
+        <a href="https://www.instagram.com/isarios_estetica/" target="_blank" rel="noopener" class="btn btn-light btn-block">Ver o Instagram</a>
+        <div class="socials">
+          <a href="https://www.instagram.com/isarios_estetica/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s0 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58 0-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.21 15.58 2.2 15.2 2.2 12s0-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.21 8.8 2.2 12 2.2zm0 3.06A6.74 6.74 0 1 0 12 18.8a6.74 6.74 0 0 0 0-13.48zm0 11.12A4.38 4.38 0 1 1 12 7.6a4.38 4.38 0 0 1 0 8.78zM18.3 5a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+          <a href="https://wa.me/5535997627145" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <span class="wm"><span class="n">Isabella Rios</span><span class="s">Lash Designer &amp; Esteticista</span></span>
+    <p class="made">Especialista em volume brasileiro · Pouso Alegre / MG<br>Av. Moisés Lopes da Silva, 585</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://api.whatsapp.com/send?phone=5535997627145&text=Ol%C3%A1%2C%20Isabella!%20Vim%20pelo%20site%20e%20quero%20agendar%20meu%20hor%C3%A1rio." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 3.5 17.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm4.5 12.4c-.3-.15-1.8-.9-2.08-1-.28-.1-.48-.15-.68.15s-.78 1-.96 1.2c-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.07-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.12 3.24 5.14 4.54.72.31 1.28.5 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.8-.74 2.05-1.45.25-.7.25-1.31.18-1.44-.07-.13-.27-.2-.57-.35z"/></svg>
+</a>
+
+<script>
+const burger=document.getElementById('burger'),mm=document.getElementById('mobileMenu');
+burger.addEventListener('click',()=>mm.classList.toggle('open'));
+mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el);});
+</script>
+</body>
+</html>
